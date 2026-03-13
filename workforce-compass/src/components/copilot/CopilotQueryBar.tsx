@@ -1,7 +1,7 @@
 import React from "react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import { Send, Sparkles, Command } from "lucide-react";
+import { Send, BrainCircuit, Command } from "lucide-react";
 
 interface QueryBarProps {
     onSend: (query: string) => void;
@@ -24,7 +24,7 @@ export function CopilotQueryBar({ onSend, loading }: QueryBarProps) {
             <div className="absolute -inset-1 bg-gradient-to-r from-primary/20 via-primary/5 to-primary/20 rounded-[2.5rem] blur opacity-40 group-focus-within:opacity-100 transition duration-1000 group-focus-within:duration-200"></div>
             <div className="relative flex items-center bg-background border-2 border-border/40 hover:border-primary/40 focus-within:border-primary rounded-[2.2rem] p-2 pr-4 shadow-2xl transition-all duration-300">
                 <div className="h-12 w-12 rounded-full bg-secondary/50 flex items-center justify-center ml-2 border border-border/40">
-                    <Sparkles className="h-5 w-5 text-primary" />
+                    <BrainCircuit className="h-5 w-5 text-primary" />
                 </div>
                 <Input
                     value={query}

@@ -174,7 +174,7 @@ export function LandingPage() {
 
                     {/* Big animated name */}
                     <h1 className="text-6xl font-black tracking-tight md:text-8xl lg:text-[9rem] leading-none">
-                        <AnimatedTitle text="WorkforceIQ" />
+                        <AnimatedTitle text="Workforce Digital Twin" />
                     </h1>
 
                     {/* Tagline */}
@@ -252,7 +252,7 @@ export function LandingPage() {
                         </span>
                     </h2>
                     <p className="text-sm text-white/50 leading-relaxed">
-                        WorkforceIQ gives enterprise leaders a real-time simulation engine, AI-powered recommendations,
+                        Workforce Digital Twin gives enterprise leaders a real-time simulation engine, AI-powered recommendations,
                         and deep org analytics — all in one decision suite.
                     </p>
                 </motion.div>
@@ -289,7 +289,7 @@ export function LandingPage() {
                         Ready to lead with clarity?
                     </h2>
                     <p className="text-sm text-white/50 leading-relaxed">
-                        Join forward-thinking organizations using WorkforceIQ to model, predict, and de-risk every major people decision.
+                        Join forward-thinking organizations using Workforce Digital Twin to model, predict, and de-risk every major people decision.
                     </p>
                     <Link to="/dashboard">
                         <motion.button

@@ -25,7 +25,7 @@ const resources = {
                 "title_part1": "Simulate. Compare.",
                 "title_part2": "Decide with clarity.",
                 "subtitle": "Visualize, simulate, and optimize your workforce strategy with AI-driven predictive intelligence.",
-                "description": "Enterprise leaders use WorkforceIQ to model workforce risk scenarios, compare HR strategies side-by-side, and receive AI-generated strategic recommendations — all in real time.",
+                "description": "Enterprise leaders use Workforce Digital Twin to model workforce risk scenarios, compare HR strategies side-by-side, and receive AI-generated strategic recommendations — all in real time.",
                 "cta": "Launch Command Center"
             },
             "features": {
@@ -43,6 +43,76 @@ const resources = {
                     "title": "AI Explanations",
                     "desc": "Get natural-language strategic recommendations powered by decision intelligence models."
                 }
+            },
+            "about_page": {
+                "headline": {
+                    "title": "Simulate Your Organization's Future",
+                    "subtitle": "The first digital twin engine for workforce planning and strategic decision-making."
+                },
+                "what_is": {
+                    "title": "What This Platform Is",
+                    "content": "Workforce Digital Twin is a high-fidelity simulation engine that models your organization’s people, projects, and reporting structures. We empower leaders to test structural changes and simulate decisions in a safe sandbox before executing them in reality."
+                },
+                "problem": {
+                    "title": "The Problem",
+                    "subtitle": "Organizations often make critical hiring, restructuring, and workforce decisions blindly. The results are predictable:",
+                    "items": [
+                        "Lost productivity across misaligned teams",
+                        "Project delays due to unforeseen resource bottlenecks",
+                        "Employee burnout from imbalanced workloads",
+                        "Financial loss from inefficient organizational design"
+                    ]
+                },
+                "solution": {
+                    "title": "The Solution: See The Impact Before You Act",
+                    "items": [
+                        "Creating a live digital model of your entire workforce",
+                        "Running what-if organizational simulations at scale",
+                        "Predicting outcomes and cascading effects before any decision is implemented"
+                    ]
+                },
+                "how_it_works": {
+                    "title": "How Workforce Digital Twin Works",
+                    "subtitle": "Simulate critical workforce decisions in a risk-free sandbox before they impact your real-world organization.",
+                    "steps": [
+                        { "title": "Import Organizational Data", "desc": "Seamlessly integrate your existing HRIS, project management, and skills data to populate your workforce ecosystem." },
+                        { "title": "Build the Digital Workforce Model", "desc": "The platform constructs a high-fidelity digital twin, mapping reporting hierarchies, cross-functional dependencies, and real-time project workloads." },
+                        { "title": "Select a Workforce Scenario", "desc": "Define variables you want to stress-test: attrition, hiring delays, restructuring, budget changes, and price shocks." },
+                        { "title": "Run Simulation Engine", "desc": "Execute thousands of high-speed Monte Carlo runs to evaluate how your organizational structure behaves under volatile conditions." },
+                        { "title": "Analyze Risk & Impact", "desc": "Instantly quantify consequences: project delays, revenue impact, burnout risk, and structural fragility." },
+                        { "title": "Strategy Recommendation", "desc": "Compare simulations and rank strategies based on prioritized outcomes to recommend the optimal path forward." }
+                    ],
+                    "visual_flow": [
+                        "Organization Data",
+                        "Digital Twin Model",
+                        "Scenario Simulation",
+                        "Risk & Financial Analysis",
+                        "Strategy Ranking",
+                        "Decision Insights"
+                    ]
+                },
+                "final_impact_message": "Instead of reacting to workforce problems, organizations can now simulate them — and choose the best strategy before real-world consequences occur.",
+                "capabilities": {
+                    "title": "Core Capabilities",
+                    "items": [
+                        "Workforce Simulation Engine",
+                        "Monte Carlo Risk Forecasting",
+                        "Organizational Graph Analysis",
+                        "Burnout & Attrition Prediction",
+                        "Financial Impact Modeling",
+                        "Strategy Decision Engine"
+                    ]
+                },
+                "why_matters": {
+                    "title": "Why It Matters",
+                    "items": [
+                        "Replace guesswork with data",
+                        "Reduce organizational risk",
+                        "Improve workforce planning",
+                        "Optimize hiring and restructuring decisions"
+                    ]
+                },
+                "final_statement": "Organizations should not guess their future — they should simulate it."
             }
         }
     },
@@ -67,7 +137,7 @@ const resources = {
                 "title_part1": "Simule. Compare.",
                 "title_part2": "Decida con claridad.",
                 "subtitle": "Visualice, simule y optimice su estrategia de personal con inteligencia predictiva impulsada por IA.",
-                "description": "Los líderes empresariales utilizan WorkforceIQ para modelar escenarios de riesgo laboral, comparar estrategias de RRHH y receive recomendaciones estratégicas generadas por IA, todo en tiempo real.",
+                "description": "Los líderes empresariales utilizan Workforce Digital Twin para modelar escenarios de riesgo laboral, comparar estrategias de RRHH y receive recomendaciones estratégicas generadas por IA, todo en tiempo real.",
                 "cta": "Lanzar Centro de Mando"
             },
             "features": {
@@ -109,7 +179,7 @@ const resources = {
                 "title_part1": "अनुकरण करें. तुलना करें.",
                 "title_part2": "स्पष्टता के साथ निर्णय लें.",
                 "subtitle": "AI-संचालित भविष्य कहनेवाला बुद्धिमत्ता के साथ अपनी कार्यबल रणनीति की कल्पना करें, अनुकरण करें और अनुकूलित करें।",
-                "description": "एंटरप्राइज़ लीडर्स कार्यबल जोखिम परिदृश्यों को मॉडल करने, मानव संसाधन रणनीतियों की तुलना करने और रीयल-टाइम में AI-जनित रणनीतिक अनुशंसाएं प्राप्त करने के लिए WorkforceIQ का उपयोग करते हैं।",
+                "description": "एंटरप्राइज़ लीडर्स कार्यबल जोखिम परिदृश्यों को मॉडल करने, मानव संसाधन रणनीतियों की तुलना करने और रीयल-टाइम में AI-जनित रणनीतिक अनुशंसाएं प्राप्त करने के लिए Workforce Digital Twin का उपयोग करते हैं।",
                 "cta": "कमांड सेंटर लॉन्च करें"
             },
             "features": {
@@ -151,7 +221,7 @@ const resources = {
                 "title_part1": "模拟。对比。",
                 "title_part2": "明智决策。",
                 "subtitle": "利用 AI 驱动的预测智能，对您的劳动力策略进行可视化、模拟和优化。",
-                "description": "企业领导者使用 WorkforceIQ 在实时中对劳动力风险场景进行建模、并排比较人力资源策略，并获得 AI 生成的战略建议。",
+                "description": "企业领导者使用 Workforce Digital Twin 在实时中对劳动力风险场景进行建模、并排比较人力资源策略，并获得 AI 生成的战略建议。",
                 "cta": "启动指挥中心"
             },
             "features": {
@@ -193,7 +263,7 @@ const resources = {
                 "title_part1": "محاكاة. مقارنة.",
                 "title_part2": "قرر بوضوح.",
                 "subtitle": "قم بتصور ومحاكاة وتحسين استراتيجية القوى العاملة الخاصة بك باستخدام الذكاء التنبؤي المدعوم بالذكاء الاصطناعي.",
-                "description": "يستخدم قادة المؤسسات WorkforceIQ لنمذجة سيناريوهات مخاطر القوى العاملة، ومقارنة استراتيجيات الموارد البشرية جنباً إلى جنب، وتلقي توصيات استراتيجية تم إنشاؤها بواسطة الذكاء الاصطناعي - كل ذلك في الوقت الفعلي.",
+                "description": "يستخدم قادة المؤسسات Workforce Digital Twin لنمذجة سيناريوهات مخاطر القوى العاملة، ومقارنة استراتيجيات الموارد البشرية جنباً إلى جنب، وتلقي توصيات استراتيجية تم إنشاؤها بواسطة الذكاء الاصطناعي - كل ذلك في الوقت الفعلي.",
                 "cta": "تشغيل مركز القيادة"
             },
             "features": {
@@ -235,7 +305,7 @@ const resources = {
                 "title_part1": "نمونہ بنائیں۔ موازنہ کریں۔",
                 "title_part2": "وضاحت کے ساتھ فیصلہ کریں۔",
                 "subtitle": "AI سے چلنے والی پیش گوئی کرنے والی ذہانت کے ساتھ اپنی ورک فورس کی حکمت عملی کو تصور کریں، تخروپن کریں، اور بہتر بنائیں۔",
-                "description": "انٹرپرائز لیڈرز حقیقی وقت میں ورکرز کے خطرے کے منظرناموں کی ماڈلنگ کرنے، HR حکمت عملیوں کا موازنہ کرنے، اور AI سے تیار کردہ اسٹریٹجک سفارشات حاصل کرنے کے لیے WorkforceIQ کا استعمال کرتے ہیں۔",
+                "description": "انٹرپرائز لیڈرز حقیقی وقت میں ورکرز کے خطرے کے منظرناموں کی ماڈلنگ کرنے، HR حکمت عملیوں کا موازنہ کرنے، اور AI سے تیار کردہ اسٹریٹجک سفارشات حاصل کرنے کے لیے Workforce Digital Twin کا استعمال کرتے ہیں۔",
                 "cta": "کمانڈ سینٹر شروع کریں"
             },
             "features": {
@@ -277,7 +347,7 @@ const resources = {
                 "title_part1": "Симулируйте. Сравнивайте.",
                 "title_part2": "Принимайте четкие решения.",
                 "subtitle": "Визуализируйте, симулируйте и оптимизируйте свою кадровую стратегию с помощью прогнозного интеллекта на базе ИИ.",
-                "description": "Руководители предприятий используют WorkforceIQ для моделирования сценариев кадровых рисков, параллельного сравнения HR-стратегий и получения стратегических рекомендаций от ИИ в режиме реального времени.",
+                "description": "Руководители предприятий используют Workforce Digital Twin для моделирования сценариев кадровых рисков, параллельного сравнения HR-стратегий и получения стратегических рекомендаций от ИИ в режиме реального времени.",
                 "cta": "Запустить Командный центр"
             },
             "features": {
@@ -319,7 +389,7 @@ const resources = {
                 "title_part1": "Simulez. Comparez.",
                 "title_part2": "Décidez avec clarté.",
                 "subtitle": "Visualisez, simulez et optimisez votre stratégie RH avec une intelligence prédictive basée sur l'IA.",
-                "description": "Les dirigeants d'entreprise utilisent WorkforceIQ pour modéliser des scénarios de risques RH, comparer des stratégies côte à côte et recevoir des recommandations stratégiques générées par l'IA - le tout en temps réel.",
+                "description": "Les dirigeants d'entreprise utilisent Workforce Digital Twin pour modéliser des scénarios de risques RH, comparer des stratégies côte à côte et recevoir des recommandations stratégiques générées par l'IA - le tout en temps réel.",
                 "cta": "Lancer le Centre de Commandement"
             },
             "features": {
@@ -361,7 +431,7 @@ const resources = {
                 "title_part1": "Simule. Compare.",
                 "title_part2": "Decida com clareza.",
                 "subtitle": "Visualize, simule e otimize sua estratégia de força de trabalho com inteligência preditiva impulsionada por IA.",
-                "description": "Líderes usam o WorkforceIQ para modelar cenários de risco, comparar estratégias de RH lado a lado e receber recomendações estratégicas geradas por IA - tudo em tempo real.",
+                "description": "Líderes usam o Workforce Digital Twin para modelar cenários de risco, comparar estratégias de RH lado a lado e receber recomendações estratégicas geradas por IA - tudo em tempo real.",
                 "cta": "Iniciar Centro de Comando"
             },
             "features": {

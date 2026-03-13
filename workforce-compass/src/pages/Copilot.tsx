@@ -5,7 +5,7 @@ import { useSimulationStore, CopilotMessage, Strategy } from "@/store/simulation
 import { CopilotQueryBar } from "@/components/copilot/CopilotQueryBar";
 import { CopilotMessageList } from "@/components/copilot/CopilotMessageList";
 import {
-    Sparkles,
+    BrainCircuit,
     Terminal,
     ShieldCheck,
     Fingerprint,
@@ -114,7 +114,7 @@ export default function Copilot() {
                     <div className="h-20 border-b border-border/40 px-8 flex items-center justify-between bg-card/10 backdrop-blur-md">
                         <div className="flex items-center gap-3">
                             <div className="h-9 w-9 rounded-xl bg-primary/10 flex items-center justify-center border border-primary/20">
-                                <Sparkles className="h-5 w-5 text-primary" />
+                                <BrainCircuit className="h-5 w-5 text-primary" />
                             </div>
                             <h1 className="text-xl font-black tracking-tight uppercase">Strategic Copilot</h1>
                         </div>

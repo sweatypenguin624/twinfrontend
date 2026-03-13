@@ -34,9 +34,7 @@ export function HeroSection() {
 
           {/* Description */}
           <p className="mx-auto mb-12 max-w-2xl text-base text-muted-foreground/80">
-            Enterprise leaders use WorkforceIQ to model workforce risk scenarios,
-            compare HR strategies side-by-side, and receive AI-generated strategic
-            recommendations — all in real time.
+            {t('hero.description')}
           </p>
 
           <Link to="/dashboard">

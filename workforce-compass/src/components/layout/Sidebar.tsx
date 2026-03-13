@@ -10,7 +10,7 @@ import {
     Layers,
     Wallet,
     GitMerge,
-    BotMessageSquare
+    BrainCircuit
 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -39,7 +39,7 @@ const sections: NavSection[] = [
         title: "Decision Intelligence",
         items: [
             { label: "Predictive AI", icon: Zap, path: "/predictive-intelligence" },
-            { label: "Strategic Copilot", icon: BotMessageSquare, path: "/copilot" },
+            { label: "Strategic Copilot", icon: BrainCircuit, path: "/copilot" },
             { label: "Decision History", icon: History, path: "/history" },
         ]
     },

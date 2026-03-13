@@ -33,7 +33,7 @@ export function Navbar() {
             <Activity className="h-4 w-4 text-white" />
           </div>
           <span className="text-sm font-bold tracking-tight text-white">
-            Workforce<span className="text-white/50">IQ</span>
+            Workforce <span className="text-white/50">Digital Twin</span>
           </span>
         </Link>
 
